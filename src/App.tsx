@@ -5,6 +5,7 @@ import { AppearanceProvider } from './contexts/AppearanceContext';
 import { AuthPage } from './components/AuthPage';
 import { Messenger } from './components/Messenger';
 
+
 function AppContent() {
   const { user } = useAuth();
   
@@ -17,6 +18,7 @@ function AppContent() {
 
 export function App() {
   return (
+    
     <ThemeProvider>
       <LanguageProvider>
         <AppearanceProvider>
